@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-05-06T11:31:28.396077",
+  "queries": [
+    "What is GraphRAG and how does it work?",
+    "Research the latest developments in quantum computing",
+    "Explain the benefits of microservices architecture"
+  ],
+  "single_agent": [
+    {
+      "success": true,
+      "latency": 10.362380027770996,
+      "response_length": 4644,
+      "sources_count": 5,
+      "response": "**Understanding GraphRAG: An Overview**\n\nGraphRAG (Graph-based Retrieval-Augmented Generation) is a novel approach that integrates graph-based structures with retrieval-augmented generation methods. This combination enhances the capabilities of machine learning models, particularly in the domain of natural language processing (NLP) and information retrieval.\n\n### 1. What is GraphRAG?\n\nGraphRAG leverages the structural properties of graphs to improve the retrieval of information and the generatio..."
+    },
+    {
+      "success": true,
+      "latency": 11.179856777191162,
+      "response_length": 4139,
+      "sources_count": 5,
+      "response": "Quantum computing is an evolving field that integrates principles of quantum mechanics with computer science to revolutionize data processing capabilities. Here, we will explore the latest developments based on recent literature and resources, focusing on theoretical advancements, practical applications, and future trends in quantum computing.\n\n### 1. **Recent Theoretical Developments**\nRecent research has focused on enhancing quantum algorithms and error correction methods, which are crucial fo..."
+    },
+    {
+      "success": true,
+      "latency": 13.679831504821777,
+      "response_length": 4283,
+      "sources_count": 5,
+      "response": "Microservices architecture is a software development approach that structures an application as a collection of loosely coupled services, each of which implements a specific business capability. This architectural style has gained significant traction in recent years due to its numerous advantages over traditional monolithic architectures. Below is a comprehensive overview of the benefits of microservices architecture, drawing on various sources.\n\n### 1. **Scalability**\n\nMicroservices allow indi..."
+    }
+  ],
+  "multi_agent": [
+    {
+      "success": true,
+      "latency": 36.284456968307495,
+      "response_length": 5520,
+      "sources_count": 5,
+      "route_history": [
+        "researcher",
+        "analyst",
+        "writer",
+        "done"
+      ],
+      "iterations": 4,
+      "response": "# Understanding GraphRAG: A Comprehensive Overview\n\n## Introduction\nGraphRAG, or Graph Retrieval-Augmented Generation, represents a cutting-edge approach that merges the capabilities of graph structures with retrieval-augmented generation methods. This innovative framework enhances the efficiency and effectiveness of information retrieval and generation by leveraging the relationships and contextual relevance inherent in graph databases. As organizations increasingly seek tools that yield precis..."
+    },
+    {
+      "success": true,
+      "latency": 37.753568172454834,
+      "response_length": 5781,
+      "sources_count": 5,
+      "route_history": [
+        "researcher",
+        "analyst",
+        "writer",
+        "done"
+      ],
+      "iterations": 4,
+      "response": "# The Latest Developments in Quantum Computing\n\n## Introduction\nQuantum computing stands at the forefront of technological innovation, promising to revolutionize various sectors through its unique computational capabilities. With advancements in theoretical models, hardware stability, and algorithm development, the field is rapidly evolving. This paper synthesizes the latest findings and insights on quantum computing, highlighting significant advancements, practical applications, and future dire..."
+    },
+    {
+      "success": true,
+      "latency": 40.86801266670227,
+      "response_length": 5329,
+      "sources_count": 5,
+      "route_history": [
+        "researcher",
+        "analyst",
+        "writer",
+        "done"
+      ],
+      "iterations": 4,
+      "response": "# The Benefits of Microservices Architecture\n\n## Introduction\n\nMicroservices architecture represents a paradigm shift in software design, breaking applications down into smaller, independently deployable services that communicate through well-defined APIs. This approach contrasts sharply with traditional monolithic architectures, where applications are tightly coupled and usually require significant effort to scale or update. As organizations seek to enhance their software development processes,..."
+    }
+  ]
+}
